@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>X Crawler Management</title>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      font-family: sans-serif;
+      padding: 20px;
+      background: #f4f4f4;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: auto;
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+
+    th,
+    td {
+      padding: 12px;
+      text-align: left;
+      border-bottom: 1px solid #ddd;
+    }
+
+    th {
+      background-color: #1DA1F2;
+      color: white;
+    }
+
+    .delete-btn {
+      color: red;
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+
+    .clear-all {
+      margin-top: 20px;
+      padding: 10px;
+      background: #ff4444;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h2>Quản lý lịch sử Crawl</h2>
+    <p>Dưới đây là các User đã lưu mốc dừng (Last ID).</p>
+    <table id="userTable">
+      <thead>
+        <tr>
+          <th>Username</th>
+          <th>ID cuối cùng (Mốc dừng)</th>
+          <th>Hành động</th>
+        </tr>
+      </thead>
+      <tbody>
+      </tbody>
+    </table>
+    <button class="clear-all" id="clearAll">Xóa toàn bộ dữ liệu</button>
+  </div>
+  <script src="options.js"></script>
+</body>
+
+</html>

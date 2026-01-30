@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "X Media Link Crawler",
+  "version": "1.1",
+  "permissions": [
+    "storage",
+    "downloads",
+    "scripting",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://twitter.com/*",
+    "https://x.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "options_page": "options.html"
+}
